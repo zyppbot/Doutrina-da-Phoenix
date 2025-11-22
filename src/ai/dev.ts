@@ -1,0 +1,21 @@
+'use server';
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/generate-spell-concept.ts';
+import '@/ai/flows/analyze-drawing-flow.ts';
+import '@/ai/flows/analyze-poetry-flow.ts';
+import '@/ai/flows/analyze-music-flow.ts';
+import '@/ai/flows/analyze-dance-flow.ts';
+import '@/ai/flows/analyze-martial-arts-flow.ts';
+import '@/ai/flows/analyze-sculpture-flow.ts';
+import '@/ai/flows/analyze-new-material-flow.ts';
+import '@/ai/flows/analyze-prayer-flow.ts';
+import '@/ai/flows/analyze-mudra-flow.ts';
+import '@/ai/flows/analyze-herbal-arrangement-flow.ts';
+import '@/ai/flows/analyze-gastronomy-flow.ts';
+import '@/ai/flows/analyze-new-origami-paper-flow.ts';
+import '@/ai/flows/analyze-crafting-flow.ts';
+import '@/ai/flows/analyze-new-crafting-piece-flow.ts';
+import '@/ai/flows/analyze-new-crafting-technique-flow.ts';
+import '@/ai/flows/analyze-new-crafting-material-flow.ts';
